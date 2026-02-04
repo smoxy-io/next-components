@@ -1,0 +1,17 @@
+{
+  "name": "@smoxy-io/next-components",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smoxy-io/next-components.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "nextjs-google-analytics": "^2.3.7"
+  },
+  "peerDependencies": {
+    "@smoxy-io/react-components": ">=1",
+    "next": ">=16",
+    "react": ">=19"
+  }
+}
